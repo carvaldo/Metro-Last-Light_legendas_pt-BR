@@ -41,14 +41,20 @@ Na biblioteca Steam, abra a página de *Metro Last Light Redux* → ícone de **
    ![Steam: Compatibilidade → Steam Linux Runtime 1.0](docs/steam-compatibilidade-runtime-1.0.jpg)
 4. No jogo, mantenha o idioma **English** nas opções — a tradução substitui o ficheiro `stable_us.lng` (inglês).
 
-### Caminho típico no Linux
+### Alternativa: instalar pelo terminal
+
+Em vez dos passos 1–2, na raiz deste repositório:
 
 ```bash
 GAME="$HOME/.local/share/Steam/steamapps/common/Metro Last Light Redux"
-cp "$GAME/content.vfx" "$GAME/content.vfx.vanilla.bak"
+# Se a pasta for outra, use a aberta em «Explorar arquivos locais».
+
+cp -n "$GAME/content.vfx" "$GAME/content.vfx.vanilla.bak"
 cp content/localization/content.vfx "$GAME/content.vfx"
 cp content/localization/content_mod.vfs0 "$GAME/content_mod.vfs0"
 ```
+
+`cp -n` não sobrescreve um backup já existente. Depois continue no passo 3.
 
 ## Reverter
 
