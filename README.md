@@ -13,7 +13,7 @@ A tradução PT-BR foi obtida (e pode ser baixada) em [tribogamer.com/traducoes]
 | `content/localization/content_mod.vfs0` | Arquivo de mod com o `.lng` |
 | `content/localization/content.vfx` | Catálogo VFX apontando o idioma para o mod |
 
-Ferramenta auxiliar (outro repositório): [Metro-Redux-Tools](../Metro-Redux-Tools) — exportar/importar `.lng` ↔ JSON e gerar o mod.
+Ferramenta auxiliar (outro repositório): [Metro-Redux-Tools](https://github.com/carvaldo/Metro-Redux-Tools) — exportar/importar `.lng` ↔ JSON e gerar o mod.
 
 ## Instalação rápida
 
