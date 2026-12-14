@@ -1,12 +1,12 @@
 # Metro Last Light Redux — legendas pt-BR
 
-Tradução para **português brasileiro** do *Metro Last Light Redux* (Steam / Linux nativo).
+Tradução para **português brasileiro** do *Metro Last Light Redux*.
 
 ## Estado: em progresso
 
 Esta branch (`main`) é a tradução **própria / em andamento**.
 
-**Progresso:** 114 / 27036 linhas (~0,4%) — ver commit [`wipe: progresso da tradução - 114 / 27036`](https://github.com/carvaldo/Metro-Last-Light_legendas_pt-BR/commit/30d9f29).
+**Progresso:** 114 / 27036 linhas (~0,4%).
 
 Ainda **não** há pacote de mod instalável aqui.
 
