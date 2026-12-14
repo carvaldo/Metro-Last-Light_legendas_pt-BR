@@ -67,15 +67,23 @@ cp content/localization/content_mod.vfs0 "$GAME/content_mod.vfs0"
 
 ## Editar a tradução
 
-1. Altere as strings em `stable_pt-BR.json` (UTF-8).
-2. Com o **Metro Redux Tools**:
+Use o [Metro-Redux-Tools](https://github.com/carvaldo/Metro-Redux-Tools) (fork Linux / Steam nativo). No README do programa:
+
+- [Quick Start](https://github.com/carvaldo/Metro-Redux-Tools#quick-start) — instalação e arranque
+- [Fluxo de mod](https://github.com/carvaldo/Metro-Redux-Tools#fluxo-de-mod--mod-workflow) — extrair, editar, Build Mod e Install
+- [Formato `.lng`](https://github.com/carvaldo/Metro-Redux-Tools#lng-localization-format) — export/import JSON e tabela de caracteres
+
+Resumo para esta tradução:
+
+1. Altere as strings em [`stable_pt-BR.json`](https://github.com/carvaldo/Metro-Last-Light_legendas_pt-BR/blob/traducao_tribo_gamer/stable_pt-BR.json) (UTF-8).
+2. No Metro Redux Tools:
    1. Abra a pasta do jogo (instalação Steam atual).
    2. **Localization** → Import JSON → escolha `stable_pt-BR.json` e o `stable_us.lng` **vanilla** da mesma instalação como referência.
    3. Guarde o `.lng` gerado em `content/localization/stable_us.lng` (estrutura de pastas do jogo).
    4. **Mod Builder** → Scan → Build Mod → gera `content_mod.vfs0` + `content.vfx`.
    5. Instale na pasta do jogo (botão *Install* ou cópia manual).
 
-   Ao reconstruir, use sempre o `stable_us.lng` **vanilla da mesma instalação Steam** como referência da tabela de caracteres.
+Ao reconstruir, use sempre o `stable_us.lng` **vanilla da mesma instalação Steam** como referência da tabela de caracteres.
 
 ## Requisitos
 
