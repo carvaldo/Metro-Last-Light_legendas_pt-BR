@@ -35,7 +35,10 @@ Na biblioteca Steam, abra a página de *Metro Last Light Redux* → ícone de **
 
    - `content/localization/content.vfx` → `content.vfx` (substitui o existente)
    - `content/localization/content_mod.vfs0` → `content_mod.vfs0` (novo ficheiro na raiz do jogo)
-3. No Linux, lance o jogo com **Steam Linux Runtime 1.0 (scout)** (build nativo), não Proton.
+3. No Linux, lance o jogo com **Steam Linux Runtime 1.0 (scout)** (build nativo), não Proton.  
+   Propriedades do jogo → **Compatibilidade** → ferramenta **Padrão (Steam Linux Runtime 1.0)**:
+
+   ![Steam: Compatibilidade → Steam Linux Runtime 1.0](docs/steam-compatibilidade-runtime-1.0.jpg)
 4. No jogo, mantenha o idioma **English** nas opções — a tradução substitui o ficheiro `stable_us.lng` (inglês).
 
 ### Caminho típico no Linux
