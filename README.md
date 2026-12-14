@@ -17,6 +17,14 @@ Ferramenta auxiliar (outro repositório): [Metro-Redux-Tools](https://github.com
 
 ## Instalação rápida
 
+### Encontrar a pasta do jogo
+
+Na biblioteca Steam, abra a página de *Metro Last Light Redux* → ícone de **engrenagem** → **Gerenciar** → **Explorar arquivos locais**:
+
+![Steam: Gerenciar → Explorar arquivos locais](docs/steam-explorar-arquivos-locais.jpg)
+
+### Passos
+
 1. Faça **backup** dos ficheiros originais na pasta do jogo (recomendado):
    - `content.vfx` → `content.vfx.vanilla.bak`
 2. Copie para a pasta do jogo Steam:
