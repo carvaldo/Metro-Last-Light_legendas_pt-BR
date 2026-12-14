@@ -89,7 +89,7 @@ Ao reconstruir, use sempre o `stable_us.lng` **vanilla da mesma instalação Ste
 
 - Metro Last Light Redux (Steam)
 - Build **nativo Linux** + Steam Linux Runtime 1.0 (scout)
-- Para editar: Python 3 + [Metro-Redux-Tools](https://github.com/carvaldo/Metro-Redux-Tools) (`lz4`, etc.)
+- Para editar a tradução: [Metro-Redux-Tools](https://github.com/carvaldo/Metro-Redux-Tools) com **Python 3.9+**, `customtkinter` e `lz4` (ver [Quick Start](https://github.com/carvaldo/Metro-Redux-Tools#quick-start))
 
 ## Licença
 
