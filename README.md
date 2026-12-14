@@ -8,12 +8,14 @@ A tradução PT-BR foi obtida (e pode ser baixada) em [tribogamer.com/traducoes]
 
 | Ficheiro | Função |
 |----------|--------|
-| `stable_pt-BR.json` | Traduções em Unicode (editável) |
-| `stable_us.lng` | Localização já codificada no formato do jogo |
-| `content/localization/content_mod.vfs0` | Arquivo de mod com o `.lng` |
-| `content/localization/content.vfx` | Catálogo VFX apontando o idioma para o mod |
+| [`stable_pt-BR.json`](https://github.com/carvaldo/Metro-Last-Light_legendas_pt-BR/blob/traducao_tribo_gamer/stable_pt-BR.json) | Traduções em Unicode (editável) |
+| [`stable_us.lng`](https://github.com/carvaldo/Metro-Last-Light_legendas_pt-BR/raw/traducao_tribo_gamer/stable_us.lng) | Localização já codificada no formato do jogo |
+| [`content/localization/content_mod.vfs0`](https://github.com/carvaldo/Metro-Last-Light_legendas_pt-BR/raw/traducao_tribo_gamer/content/localization/content_mod.vfs0) | Arquivo de mod com o `.lng` |
+| [`content/localization/content.vfx`](https://github.com/carvaldo/Metro-Last-Light_legendas_pt-BR/raw/traducao_tribo_gamer/content/localization/content.vfx) | Catálogo VFX apontando o idioma para o mod |
 
 Ferramenta auxiliar (outro repositório): [Metro-Redux-Tools](https://github.com/carvaldo/Metro-Redux-Tools) — exportar/importar `.lng` ↔ JSON e gerar o mod.
+
+Repositório desta tradução: [carvaldo/Metro-Last-Light_legendas_pt-BR](https://github.com/carvaldo/Metro-Last-Light_legendas_pt-BR/tree/traducao_tribo_gamer) (branch `traducao_tribo_gamer`).
 
 ## Instalação rápida
 
@@ -21,7 +23,7 @@ Ferramenta auxiliar (outro repositório): [Metro-Redux-Tools](https://github.com
 
 Na biblioteca Steam, abra a página de *Metro Last Light Redux* → ícone de **engrenagem** → **Gerenciar** → **Explorar arquivos locais**:
 
-![Steam: Gerenciar → Explorar arquivos locais](docs/steam-explorar-arquivos-locais.jpg)
+![Steam: Gerenciar → Explorar arquivos locais](https://raw.githubusercontent.com/carvaldo/Metro-Last-Light_legendas_pt-BR/traducao_tribo_gamer/docs/steam-explorar-arquivos-locais.jpg)
 
 ### Passos
 
@@ -34,13 +36,13 @@ Na biblioteca Steam, abra a página de *Metro Last Light Redux* → ícone de **
    …/steamapps/common/Metro Last Light Redux/
    ```
 
-   - `content/localization/content.vfx` → `content.vfx` (substitui o existente)
-   - `content/localization/content_mod.vfs0` → `content_mod.vfs0` (novo ficheiro na raiz do jogo)  
+   - [`content/localization/content.vfx`](https://github.com/carvaldo/Metro-Last-Light_legendas_pt-BR/raw/traducao_tribo_gamer/content/localization/content.vfx) → `content.vfx` (substitui o existente)
+   - [`content/localization/content_mod.vfs0`](https://github.com/carvaldo/Metro-Last-Light_legendas_pt-BR/raw/traducao_tribo_gamer/content/localization/content_mod.vfs0) → `content_mod.vfs0` (novo ficheiro na raiz do jogo)  
    *(idem — ver [alternativa pelo terminal](#alternativa-instalar-pelo-terminal))*
 3. No Linux, lance o jogo com **Steam Linux Runtime 1.0 (scout)** (build nativo), não Proton.  
    Propriedades do jogo → **Compatibilidade** → ferramenta **Padrão (Steam Linux Runtime 1.0)**:
 
-   ![Steam: Compatibilidade → Steam Linux Runtime 1.0](docs/steam-compatibilidade-runtime-1.0.jpg)
+   ![Steam: Compatibilidade → Steam Linux Runtime 1.0](https://raw.githubusercontent.com/carvaldo/Metro-Last-Light_legendas_pt-BR/traducao_tribo_gamer/docs/steam-compatibilidade-runtime-1.0.jpg)
 4. No jogo, mantenha o idioma **English** nas opções — a tradução substitui o ficheiro `stable_us.lng` (inglês).
 
 ### Alternativa: instalar pelo terminal
@@ -79,11 +81,11 @@ cp content/localization/content_mod.vfs0 "$GAME/content_mod.vfs0"
 
 - Metro Last Light Redux (Steam)
 - Build **nativo Linux** + Steam Linux Runtime 1.0 (scout)
-- Para editar: Python 3 + [Metro-Redux-Tools](../Metro-Redux-Tools) (`lz4`, etc.)
+- Para editar: Python 3 + [Metro-Redux-Tools](https://github.com/carvaldo/Metro-Redux-Tools) (`lz4`, etc.)
 
 ## Licença
 
-Ver [LICENSE](LICENSE).
+Ver [LICENSE](https://github.com/carvaldo/Metro-Last-Light_legendas_pt-BR/blob/traducao_tribo_gamer/LICENSE).
 
 ## Changelog
 
