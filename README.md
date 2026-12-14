@@ -26,7 +26,8 @@ Na biblioteca Steam, abra a página de *Metro Last Light Redux* → ícone de **
 ### Passos
 
 1. Faça **backup** dos ficheiros originais na pasta do jogo (recomendado):
-   - `content.vfx` → `content.vfx.vanilla.bak`
+   - `content.vfx` → `content.vfx.vanilla.bak`  
+   *(ou use a [alternativa pelo terminal](#alternativa-instalar-pelo-terminal))*
 2. Copie para a pasta do jogo Steam:
 
    ```text
@@ -34,7 +35,8 @@ Na biblioteca Steam, abra a página de *Metro Last Light Redux* → ícone de **
    ```
 
    - `content/localization/content.vfx` → `content.vfx` (substitui o existente)
-   - `content/localization/content_mod.vfs0` → `content_mod.vfs0` (novo ficheiro na raiz do jogo)
+   - `content/localization/content_mod.vfs0` → `content_mod.vfs0` (novo ficheiro na raiz do jogo)  
+   *(idem — ver [alternativa pelo terminal](#alternativa-instalar-pelo-terminal))*
 3. No Linux, lance o jogo com **Steam Linux Runtime 1.0 (scout)** (build nativo), não Proton.  
    Propriedades do jogo → **Compatibilidade** → ferramenta **Padrão (Steam Linux Runtime 1.0)**:
 
