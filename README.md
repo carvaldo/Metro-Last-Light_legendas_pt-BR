@@ -2,7 +2,7 @@
 
 Tradução para **português brasileiro** do *Metro Last Light Redux* (Steam / Linux nativo), via substituição de `content/localization/stable_us.lng`.
 
-A versão PT-BR foi obtida (e pode ser baixada) em [tribogamer.com/traducoes](https://tribogamer.com/traducoes/).
+A tradução PT-BR foi obtida (e pode ser baixada) em [tribogamer.com/traducoes](https://tribogamer.com/traducoes/).
 
 ## Conteúdo do repositório
 
